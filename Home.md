@@ -40,7 +40,7 @@ Z   0.25 0.5  0.25
 
 ### Wahrscheinlichkeitsmonade
 
-Zusammengesetzte Zufallsexperimente stellen eine monadische Verkettung auf Wahrscheinlichkeitsverteilungen.
+Zusammengesetzte Zufallsexperimente stellen eine monadische Verkettung auf Wahrscheinlichkeitsverteilungen (Dist) dar.
 Man nimmt den Ausgang des ersten Experiments und ermittelt die resultierende Wahrscheinlichkeitsverteilung der zweiten 
 Zufallsvariable.
 
@@ -48,7 +48,7 @@ Zufallsvariable.
 
 (>=> ist die Kleisli Verkettung, die Kleisli Monade hier hat den Träger Zufallsvariable (Dist) und die Morphismen: bedingte Wahrscheinlichkeitsverteilungen: a -> Dist b)
 
-Im Beispiel oben ist a Unit (der Münzwurf hat keine Eingangsabhängigkeit), b ist der Münzwurf. c sind die natürlichen Zahlen. 
+Im Beispiel oben ist a Unit (der Münzwurf hat keine Eingangsabhängigkeit), b ist der Münzwurf. c sind die natürlichen Zahlen. Das Resultat der Verkettung ist eine bedingte Wahrscheinlichkeitsverteilung von Unit in die natürlichen Zahlen, also letztlich eine Wahrscheinlichkeitsverteilung auf den natürlichen Zahlen.
 
 Die Verkettung bedingter Wahrscheinlichkeiten ist bei zusammengesetzten Zufallsexperimenten unmittelbar einleuchtend, ist aber grundsätzlich in allen Probabilistischen Modellen mit mehreren Zufallsvariablen möglich. Die Wahrscheinlichkeitsmonade ist einfach ein Rechenkalkül für bedingte Wahrscheinlichkeiten.
 
