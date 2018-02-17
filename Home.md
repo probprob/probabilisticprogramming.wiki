@@ -1,0 +1,66 @@
+
+# Probabilistisches Programmieren in Haskell
+
+## Orientierung
+#### Beispiel (Hakaru10):  
+
+ das definiert die joint distribution von x (Bernoulli) und y (Mixture Normalverteilung)
+```
+p1 =do x←dist bern 0.5
+     y←if x then dist norm 10 1 else dist norm 11 1
+     return (x,y)
+```
+
+### Probabilistic Programming Languages
+
+
+PP vereinfacht die Spezifikation und Auswertung probabilistischer Modelle. Die Modelle werden programmiert, Compiler und Runtime ermöglichen unterschiedliche Auswertungsstrategien. Die ganze Bandbreite probabilistischer Modelle kann möglich sein: lineare Regression, Bayes Netze, Neuronale Netze, Gauss Prozesse ...
+
+
+Es gibt keine klare Abgrenzung zu Frameworks wie scikit-learn oder Tensorflow. scikit-learns API ist modular aufgebaut. Man kann das durchaus als Shallow Embedding einer DSL verstehen. Tensorflow trennt schon immer Spezifikation und Auswertung der Modelle.
+
+Viele Implementierungsvarianten sind möglich: Shallow Embedding, Tagless Final, Deep Embedding, self-contained.
+
+Haskell war im DSL Bereich schon immer stark und bietet sich als Einbettungssprache an.
+
+## Basics Wahrscheinlichkeitstheorie
+
+### Beispiel: zusammengesetztes Zufallsexperiment
+Der Ausgang des ersten Experiments (Münzwurf) ist relevant für das zweite Experiment (Anzahl Kopf in mehreren Münzwurfen). Kopf legt fest, dass eine Münze im zweiten Experiment geworfen wird, Zahl legt fest, dass 2 Münzen geworfen werden. Das ist die Joint Distribution:
+```
+    0    1    2
+K   0.5  0.5  0
+Z   0.25 0.5  0.25
+```
+
+* Joint Distribution
+* Conditional Distribution
+* Bayes Netze
+* Rechnen mit Conditional Distributions 
+
+### Wahrscheinlichkeitsmonade
+
+Zusammengesetzte Zufallsexperimente stellen eine monadische Verkettung auf Wahrscheinlichkeitsverteilungen.
+Man nimmt den Ausgang des ersten Experiments und ermittelt die resultierende Wahrscheinlichkeitsverteilung der zweiten 
+Zufallsvariable.
+
+> a -> Dist b  >=> b -> Dist b = a -> Dist C 
+
+(>=> ist die Kleisli Verkettung, die Kleisli Monade hier hat den Träger Zufallsvariable (Dist) und die Morphismen: bedingte Wahrscheinlichkeitsverteilungen: a -> Dist b)
+
+Im Beispiel oben ist a Unit (der Münzwurf hat keine Eingangsabhängigkeit), b ist der Münzwurf. c sind die natürlichen Zahlen. 
+
+Die Verkettung bedingter Wahrscheinlichkeiten ist bei zusammengesetzten Zufallsexperimenten unmittelbar einleuchtend, ist aber grundsätzlich in allen Probabilistischen Modellen mit mehreren Zufallsvariablen möglich. Die Wahrscheinlichkeitsmonade ist einfach ein Rechenkalkül für bedingte Wahrscheinlichkeiten.
+
+ 
+
+
+
+
+
+
+## Links
+* [PPS 2018 Probabilistic Programming Languages, Semantics, and Systems (PPS 2018)](https://popl18.sigplan.org/track/pps-2018)
+* [Probabilistic programming language - Wikipedia](https://en.wikipedia.org/wiki/Probabilistic_programming_language)
+* [API design for machine learning software: experiences from the scikit-learn project](https://arxiv.org/pdf/1309.0238.pdf)
+
