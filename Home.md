@@ -17,7 +17,9 @@ p1 =do x←dist bern 0.5
 PP vereinfacht die Spezifikation und Auswertung probabilistischer Modelle. Die Modelle werden programmiert, Compiler und Runtime ermöglichen unterschiedliche Auswertungsstrategien. Die ganze Bandbreite probabilistischer Modelle kann möglich sein: lineare Regression, Bayes Netze, Neuronale Netze, Gauss Prozesse ...
 
 
-Es gibt keine klare Abgrenzung zu Frameworks wie scikit-learn oder Tensorflow. scikit-learns API ist modular aufgebaut. Man kann das durchaus als Shallow Embedding einer DSL verstehen. Tensorflow trennt schon immer Spezifikation und Auswertung der Modelle.
+Es gibt keine klare Abgrenzung zu Frameworks wie scikit-learn oder Tensorflow. scikit-learns API ist modular aufgebaut. Man kann das durchaus als Shallow Embedding einer DSL verstehen. Der Unterschied ist, dass die Wahrscheinlichkeitsverteilungen implizit sind (Beispiel Bayes Linear Regression).
+Tensorflow trennt schon immer Spezifikation und Auswertung der Modelle. Hier gibt es aber auch explizite Verteilungen (Tensorflow Distributions)
+
 
 Viele Implementierungsvarianten sind möglich: Shallow Embedding, Tagless Final, Deep Embedding, self-contained.
 
