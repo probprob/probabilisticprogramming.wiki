@@ -26,14 +26,10 @@ Haskell war im DSL Bereich schon immer stark und bietet sich als Einbettungsspra
 ## Basics Wahrscheinlichkeitstheorie
 
 ### Beispiel: zusammengesetztes Zufallsexperiment
-Der Ausgang des ersten Experiments (Münzwurf) ist relevant für das zweite Experiment (Anzahl Kopf in mehreren Münzwurfen). Kopf legt fest, dass eine Münze im zweiten Experiment geworfen wird, Zahl legt fest, dass 2 Münzen geworfen werden. Das ist die Joint Distribution:
-```
-    0    1    2
-K   0.5  0.5  0
-Z   0.25 0.5  0.25
-```
+Der Ausgang des ersten Experiments (Münzwurf) ist relevant für das zweite Experiment (Anzahl Kopf in mehreren Münzwurfen). Kopf legt fest, dass eine Münze im zweiten Experiment geworfen wird, Zahl legt fest, dass 2 Münzen geworfen werden. 
 
 * Joint Distribution
+* Marginale Distribution
 * Conditional Distribution
 * Bayes Netze
 * Rechnen mit Conditional Distributions 
@@ -50,14 +46,33 @@ Zufallsvariable.
 
 Im Beispiel oben ist a Unit (der Münzwurf hat keine Eingangsabhängigkeit), b ist der Münzwurf. c sind die natürlichen Zahlen. Das Resultat der Verkettung ist eine bedingte Wahrscheinlichkeitsverteilung von Unit in die natürlichen Zahlen, also letztlich eine Wahrscheinlichkeitsverteilung auf den natürlichen Zahlen.
 
+Die Kleisli Verkettung kann auf das monadische Bind und dieses auf join o fmap zurückgeführt werden.
+Das Join "multipliziert" die geschachtelte Wahrscheinlichkeitsverteilung aus (Produktregel und Summenregel).
+
+```
+P(0|K) = 0.5
+P(1|K) = 0.5
+P(0|Z) = 0.25
+P(1|Z) = 0.5
+P(2|Z) = 0.25
+
+P(0)=0.5*0.5 + 0.5*0.25  = 3/8
+P(1)=0.5*0.5 + 0.5*0.5   = 4/8
+P(2)=0.5*0.25            = 1/8
+```
+Das ist die Joint Distribution:
+```
+    0    1    2
+K   0.25  0.25  0
+Z   0.125 0.25  0.125
+```
+
+(das Hackage probability Package normiert die Produktverteilung nicht)
+
+
 Die Verkettung bedingter Wahrscheinlichkeiten ist bei zusammengesetzten Zufallsexperimenten unmittelbar einleuchtend, ist aber grundsätzlich in allen Probabilistischen Modellen mit mehreren Zufallsvariablen möglich. Die Wahrscheinlichkeitsmonade ist einfach ein Rechenkalkül für bedingte Wahrscheinlichkeiten.
 
  
-
-
-
-
-
 
 ## Links
 * [PPS 2018 Probabilistic Programming Languages, Semantics, and Systems (PPS 2018)](https://popl18.sigplan.org/track/pps-2018)
