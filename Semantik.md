@@ -12,9 +12,11 @@
 
 ## Typtheorie, Einbettung in Coq 
 
-
-## Typtheorie, formale Verifikation mit Lean
+## Formale Verifikation von Programmtransformationen mit Lean
 [Certigrad ](https://arxiv.org/pdf/1706.08605.pdf)
+Ist beschränkt auf stochastic computation graphs (ala Tensorflow mit gewichteten Knoten), kann kein Conditioning.
+
+## Links
 
 
 [Probabilistic Relations](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.52.4840)
