@@ -6,26 +6,54 @@
 Die Bayes Regel ist eine einfache Beziehung zwischen "reziproken" bedingten Wahrscheinlichkeiten: P(A|B) und P(B|A). 
 Beide bedingten Wahrscheinlichkeiten sind offensichtlich proportional zu P(A und B)
 
-`` P(A|B) ~ P (A und B) ~ P(B|A)
+> P(A|B) ~ P (A und B) ~ P(B|A)
 
 genauer
 
-`` P(A|B) * P(B) = P(A und B) = P(B|A) * P(A)
+> P(A|B) * P(B) = P(A und B) = P(B|A) * P(A)
 
 also
 
-`` P(B|A) = P(A|B) / P(A)
+> P(B|A) = P(A|B) / P(A)
 
 ## Bayes Statistik
 
 Das Wissen über Systemparameter wird als Zufallsvariable modelliert. Je mehr man weiss, desto konzentrierter ist die Wahrscheinlichkeitsverteilung. Die bekannten Daten beeinflussen das Wissen, also die Wahrscheinlichkeitsverteilung der Zufallsvariable (H für Hypothese).
 
-`` P( H | Daten) = P (Daten | H) / P(Daten)
+> P( H | Daten) = P (Daten | H) / P(Daten)
 
 Wissen nach Daten = Posterior = Likelihood der Daten / Evidenz der Daten
 
 ### Vergleich mit Frequentistischer Statistik
 
+Systemparameter selbst sind keine Zufallsvariablen, sondern werden als festgelegt aber unbekannt betrachtet. Die Aussagen der FS beziehen sich auf beliebig wiederholbare Zufallsexperimente. 
+
+Schätzverfahren: 
+
+Was ist der Erwartungswert/Varianz der Anzahl Kopf für das Zufallsexperiment Münzwurf.
+(Bayes: wie sieht die Wahrscheinlichkeitsverteilung für den Parameter p (Wahrscheinlichkeit von Kopf) aus)
+
+Intervallschätzung: das Zufallsexperiment liefert ein Intervall mit der Eigenschaft: der echte Wert des Parameters liegt so und so **häufig** in dem Intervall
+(Bayes: wie sieht die Wahrscheinlichkeitsverteilung des Parameters aus, in welchem Bereich ist so und so viel Prozent der Wahrscheinlichkeitsmasse enthalten)
 
 
 * [Jake Vanderplas: Frequentism and Bayesianism: A Python-driven Primer](https://arxiv.org/abs/1411.5018)
+
+# Kausale Theorien (Pearl)
+``
+The  vocabulary of  probability calculus,  with  its
+powerful operators of conditionalization and  marginalization, is  simply insuffi-
+cient for expressing causal information.
+``
+Pearl kommt in Diskussionen mit Rubin und Gelman manchmal als Spinner rüber, er hat aber m.E. einfach recht.
+
+[JUDEA PEARL BAYESIANISM AND CAUSALITY, OR, WHY I AM ONLY A HALF-BAYESIAN](http://ftp.cs.ucla.edu/pub/stat_ser/r284-reprint.pdf)
+
+## Bayes Netze - Kausale Netze
+
+### Simpsons Paradox
+
+Murphy 26.6 Learning Causal DAGs
+
+[Bayesian Reasoning and Machine Learning 3.4.1 Simpson’s paradox](http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf)
+ 
