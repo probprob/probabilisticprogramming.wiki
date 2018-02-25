@@ -18,12 +18,16 @@ PP vereinfacht die Spezifikation und Auswertung probabilistischer Modelle. Die M
 
 
 Es gibt keine klare Abgrenzung zu Frameworks wie scikit-learn oder Tensorflow. scikit-learns API ist modular aufgebaut. Man kann das durchaus als Shallow Embedding einer DSL verstehen. Der Unterschied ist, dass die Wahrscheinlichkeitsverteilungen implizit sind (Beispiel Bayes Linear Regression).
-Tensorflow trennt schon immer Spezifikation und Auswertung der Modelle. Hier gibt es aber auch explizite Verteilungen (Tensorflow Distributions)
+
+Tensorflow trennt schon immer Spezifikation und Auswertung der Modelle. Hier gibt es aber auch explizite Verteilungen (Tensorflow Distributions). Edward ist eine PPL aufbauend auf Tensorflow Distributions.
 
 
 Viele Implementierungsvarianten sind möglich: Shallow Embedding, Tagless Final, Deep Embedding, self-contained.
 
-Haskell war im DSL Bereich schon immer stark und bietet sich als Einbettungssprache an.
+### Haskell
+
+Haskell war im DSL Bereich schon immer stark und bietet sich als Einbettungssprache an. Die eingebetteten probabilistischen Programme können einfach transformiert und optimiert werden. Die Semantik soll dabei natürlich erhalten bleiben.
+
 
 ## Basics Wahrscheinlichkeitstheorie
 
