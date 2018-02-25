@@ -53,6 +53,27 @@ Pearl kommt in Diskussionen mit Rubin und Gelman manchmal als Spinner rüber, er
 
 ### Simpsons Paradox
 
+Therapieergebnis: unwirksam für Männer und unwirksam für Frauen, aber wirksam für Gesamtheit von Männern und Frauen
+
+Arithmetik, b: behandelt , u: unbehandelt, m: Mann, f: Frau, g: gesund, k:krank 
+bmg/bmk > umg/umk  (wirksam Männer)
+und 
+bfg/bfk > ufg/ufk  (wirksam Frauen)
+folgt nicht 
+(bmg + bfg)/(bmk + bfk) > (umg + ufg)/(umk + ufk)  (wirksam Gesamt)
+
+Beispiel: 
+18/12 < 7/3  (relativ viele Männer behandelt)
+und 
+2/8 < 9/21   (relativ wenige Frauen) behandelt)
+aber
+20/20 > 16/24  (Barber)
+
+
+
+
+[Pearl: Understanding Simpson’s Paradox](http://ftp.cs.ucla.edu/pub/stat_ser/r414.pdf)
+
 Murphy 26.6 Learning Causal DAGs
 
 [Bayesian Reasoning and Machine Learning 3.4.1 Simpson’s paradox](http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf)
