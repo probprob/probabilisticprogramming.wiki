@@ -18,9 +18,12 @@ https://github.com/adscib/monad-bayes/
 
 ## Augurv2
 
+
 Compiler für eine PPL (mit CUDA Backend)
 
 https://github.com/danehuang/augurv2
+
+http://www.cs.cornell.edu/~jgm/papers/pldi17.pdf
 
 https://github.com/danehuang/danehuang.github.io/blob/master/papers/dissertation.pdf
 
