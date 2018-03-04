@@ -17,10 +17,6 @@ also
 > P(B|A) = P(A|B) / P(A)
 
 
-##Statistische Abhängigkeit und Kausalität in PPL
-
-[Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
-
 ## Bayes Statistik
 
 Das Wissen über Systemparameter wird als Zufallsvariable modelliert. Je mehr man weiss, desto konzentrierter ist die Wahrscheinlichkeitsverteilung. Die bekannten Daten beeinflussen das Wissen, also die Wahrscheinlichkeitsverteilung der Zufallsvariable (H für Hypothese).
@@ -75,11 +71,16 @@ aber
 20/20 > 16/24  (Barber)
 
 
-
-
 [Pearl: Understanding Simpson’s Paradox](http://ftp.cs.ucla.edu/pub/stat_ser/r414.pdf)
 
 Murphy 26.6 Learning Causal DAGs
 
 [Bayesian Reasoning and Machine Learning 3.4.1 Simpson’s paradox](http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf)
  
+##Statistische Abhängigkeit und Kausalität in PPL
+
+Der Datenfluss bestimmt die Kausalität. Variablenzuweisung ist der Pearlsche do-operator.
+
+
+[Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
+
