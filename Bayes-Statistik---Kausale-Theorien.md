@@ -16,6 +16,11 @@ also
 
 > P(B|A) = P(A|B) / P(A)
 
+
+##Statistische Abhängigkeit und Kausalität in PPL
+
+[Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
+
 ## Bayes Statistik
 
 Das Wissen über Systemparameter wird als Zufallsvariable modelliert. Je mehr man weiss, desto konzentrierter ist die Wahrscheinlichkeitsverteilung. Die bekannten Daten beeinflussen das Wissen, also die Wahrscheinlichkeitsverteilung der Zufallsvariable (H für Hypothese).
