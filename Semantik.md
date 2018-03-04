@@ -10,7 +10,14 @@
 
 ## Konstruktive Reals, Konstruktive Analysis, Synthetische Maßtheorie
 
+
+
 ## Typtheorie, Einbettung in Coq 
+
+Das gibt's tatsächlich. Wahrscheinlichkeitstheorie in Hott mit Hott Cauchy Reals (Hott Book Kapitel 11).
+Ziemlich abgefahren.
+
+https://www.newton.ac.uk/files/seminar/20170703110012002-1014607.pdf
 
 ## Formale Verifikation von Programmtransformationen mit Lean
 [Certigrad ](https://arxiv.org/pdf/1706.08605.pdf)
