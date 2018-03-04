@@ -81,6 +81,10 @@ Murphy 26.6 Learning Causal DAGs
 
 Der Datenfluss bestimmt die Kausalität. Variablenzuweisung ist der Pearlsche do-operator.
 
+Bei statistischer Abhängigkeit ändert die Beobachtung der einen Variable, die Verteilung der anderen Variable.
+Konditionierung (Beobachtung) ist als Funktion implementiert:
+
+> condition(A == Aval) //condition on new information about A (WebPPL)
 
 [Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
 
