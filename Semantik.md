@@ -26,12 +26,18 @@ Ziemlich abgefahren.
 
 https://www.newton.ac.uk/files/seminar/20170703110012002-1014607.pdf
 
-## Formale Verifikation von Programmtransformationen mit Lean
+## Formale Verifikation von Programmtransformationen
+
+
+
 [Certigrad ](https://arxiv.org/pdf/1706.08605.pdf)
 Ist beschränkt auf stochastic computation graphs (ala Tensorflow mit gewichteten Knoten), kann kein Conditioning.
 
 ## Links
 
+[An application of computable distributions to
+the semantics of probabilistic programming
+languages](https://danehuang.github.io/papers/compsem.pdf)
 
 [Probabilistic Relations](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.52.4840)
 
