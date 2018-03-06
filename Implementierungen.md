@@ -7,9 +7,18 @@ Die diskrete Wahrscheinlichkeitsmonade ist direkt implementiert. Die bind Implem
 
 ## Hakaru
 
+Final Tagless Embedding einer PPL.
+
+Arbeitet mit symbolischen Programmtransformationen. Disintegration, Maple Simplifier.
+
 https://github.com/hakaru-dev/hakaru
 
+siehe auch [Bayesian Optimization for Probabilistic Programs](https://arxiv.org/pdf/1707.04314.pdf)
+
 ## Hakaru10
+
+Olegs Implementierung
+
 http://okmij.org/ftp/kakuritu/Hakaru10/index.html
 
 ## monad-bayes
