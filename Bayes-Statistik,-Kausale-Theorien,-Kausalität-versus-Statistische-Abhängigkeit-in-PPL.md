@@ -14,16 +14,16 @@ genauer
 
 also
 
-> P(B|A) = P(A|B) / P(A)
+> P(B|A) = P(A|B) * P(B) / P(A)
 
 
 ## Bayes Statistik
 
 Das Wissen über Systemparameter wird als Zufallsvariable modelliert. Je mehr man weiss, desto konzentrierter ist die Wahrscheinlichkeitsverteilung. Die bekannten Daten beeinflussen das Wissen, also die Wahrscheinlichkeitsverteilung der Zufallsvariable (H für Hypothese).
 
-> P( H | Daten) = P (Daten | H) / P(Daten)
+> P( H | Daten) = P (Daten | H) * P(H) / P(Daten)
 
-Wissen nach Daten = Posterior = Likelihood der Daten / Evidenz der Daten
+Wissen nach Daten = Posterior = (Likelihood der Daten) * (Wissen vor Daten) / Evidenz der Daten
 
 ### Vergleich mit Frequentistischer Statistik
 
@@ -79,12 +79,12 @@ Murphy 26.6 Learning Causal DAGs
  
 ##Statistische Abhängigkeit und Kausalität in PPL
 
-Der Datenfluss bestimmt die Kausalität. Variablenzuweisung ist der Pearlsche do-operator.
+Der Datenfluss bestimmt die Kausalität. Variablenzuweisung in WebPPL entspricht dem Pearlschen do-operator .
 
 Bei statistischer Abhängigkeit ändert die Beobachtung der einen Variable, die Verteilung der anderen Variable.
 Konditionierung (Beobachtung) ist als Funktion implementiert:
 
-> condition(A == Aval) //condition on new information about A (WebPPL)
+> condition(A == Aval) //condition on new information about A (WebPPL) 
 
 [Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
 
