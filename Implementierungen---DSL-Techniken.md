@@ -1,5 +1,9 @@
 # Implementierungen
 
+##Background
+
+[On Machine Learning and Programming Languages](https://julialang.org/blog/2017/12/ml&pl)
+
 ## Probabilistic Functional Programming in Haskell
 https://hackage.haskell.org/package/probability
 
