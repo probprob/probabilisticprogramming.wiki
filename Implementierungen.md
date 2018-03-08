@@ -15,6 +15,14 @@ https://github.com/hakaru-dev/hakaru
 
 siehe auch [Bayesian Optimization for Probabilistic Programs](https://arxiv.org/pdf/1707.04314.pdf)
 
+
+#DSL Techniken für Number Crunching
+
+### Deep/Shallow in Haskell und C++ (Halide -> Tensor Comprehensions) 
+
+http://www.macs.hw.ac.uk/~rs46/papers/rwdsl2016/rwdsl-2016.pdf
+
+
 ## Hakaru10
 
 Olegs Implementierung
