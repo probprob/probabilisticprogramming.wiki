@@ -46,7 +46,8 @@ The  vocabulary of  probability calculus,  with  its
 powerful operators of conditionalization and  marginalization, is  simply insuffi-
 cient for expressing causal information.
 ``
-Pearl kommt in Diskussionen mit Rubin und Gelman manchmal als Spinner rüber, er hat aber m.E. einfach recht.
+
+[Michael Nielsen über kausale Theorien](http://www.michaelnielsen.org/ddi/if-correlation-doesnt-imply-causation-then-what-does/)
 
 [JUDEA PEARL BAYESIANISM AND CAUSALITY, OR, WHY I AM ONLY A HALF-BAYESIAN](http://ftp.cs.ucla.edu/pub/stat_ser/r284-reprint.pdf)
 
