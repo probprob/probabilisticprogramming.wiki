@@ -77,6 +77,8 @@ aber
 Murphy 26.6 Learning Causal DAGs
 
 [Bayesian Reasoning and Machine Learning 3.4.1 Simpson’s paradox](http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf)
+
+[Inferring causal structure: a quantum advantage](https://arxiv.org/pdf/1406.5036.pdf)
  
 ##Statistische Abhängigkeit und Kausalität in PPL
 
