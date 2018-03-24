@@ -25,6 +25,8 @@ siehe auch [Bayesian Optimization for Probabilistic Programs](https://arxiv.org/
 
 Olegs Implementierung
 
+https://github.com/banacorn/Hakaru-FLOLAC16
+
 http://okmij.org/ftp/kakuritu/Hakaru10/index.html
 
 ## monad-bayes
