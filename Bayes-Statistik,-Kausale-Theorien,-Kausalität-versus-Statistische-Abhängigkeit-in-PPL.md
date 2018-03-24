@@ -72,15 +72,19 @@ aber
 20/20 > 16/24  (Barber)
 
 
+
 [Pearl: Understanding Simpson’s Paradox](http://ftp.cs.ucla.edu/pub/stat_ser/r414.pdf)
 
 Murphy 26.6 Learning Causal DAGs
 
 [Bayesian Reasoning and Machine Learning 3.4.1 Simpson’s paradox](http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf)
 
+[R UCBAdmissions Dataset](https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/UCBAdmissions.html)
 [Inferring causal structure: a quantum advantage](https://arxiv.org/pdf/1406.5036.pdf)
  
-##Statistische Abhängigkeit und Kausalität in PPL
+
+
+## Statistische Abhängigkeit und Kausalität in PPL
 
 Der Datenfluss bestimmt die Kausalität. Variablenzuweisung in WebPPL entspricht dem Pearlschen do-operator .
 
