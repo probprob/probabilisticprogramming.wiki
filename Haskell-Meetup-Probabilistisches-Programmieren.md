@@ -12,4 +12,4 @@
 
  * Monty Hall in Haskell
 
- * Beispiel kausales Modell (Regen, Springkler, ...)
+ * Beispiel kausales Modell (Regen, Sprinkler, ...)
