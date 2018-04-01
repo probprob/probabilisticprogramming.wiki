@@ -95,3 +95,8 @@ Konditionierung (Beobachtung) ist als Funktion implementiert:
 
 [Probabilistic Models of Cognition](https://probmods.org/chapters/04-patterns-of-inference.html)
 
+### Kausale und statistiche Verbindungen von Neuronen
+
+Das bezieht sich direkt auf Pearl: 
+
+[From correlation to causation: Estimating effective connectivity from zero-lag covariances of brain signals](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006056)
