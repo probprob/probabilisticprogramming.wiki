@@ -4,9 +4,7 @@
 
 [On Machine Learning and Programming Languages](https://julialang.org/blog/2017/12/ml&pl)
 
-[Tensorflow Probability](https://medium.com/tensorflow/introducing-tensorflow-probability-dca4c304e245)
-
-[PPL Architekturbild](https://medium.com/tensorflow/introducing-tensorflow-probability-dca4c304e245)
+[Tensorflow Probability / PPL Architekturbild](https://medium.com/tensorflow/introducing-tensorflow-probability-dca4c304e245)
 
 ## Probabilistic Functional Programming in Haskell
 https://hackage.haskell.org/package/probability
