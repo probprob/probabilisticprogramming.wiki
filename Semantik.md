@@ -26,6 +26,10 @@ Ziemlich abgefahren.
 
 https://www.newton.ac.uk/files/seminar/20170703110012002-1014607.pdf
 
+da ist inzwischen einiges passiert:
+
+http://www.cs.au.dk/~spitters/ProbProg.pdf
+
 ## Formale Verifikation von Programmtransformationen
 
 
