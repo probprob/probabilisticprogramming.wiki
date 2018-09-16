@@ -1,3 +1,4 @@
+[Tom Rainforth: I have written a tutorial (masquerading as my thesis) on probabilistic programming and Monte Carlo inference. It starts with the absolute basics and takes you all the way through to some cutting edge developments.](https://www.robots.ox.ac.uk/~twgr/assets/pdf/rainforth2017thesis.pdf)
 
 # Bayes Statistik
 
